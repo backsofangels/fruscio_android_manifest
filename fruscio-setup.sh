@@ -1,7 +1,7 @@
 #!/bin/bash
 
 # =================================================================
-# Nosferatu OS - Environment Setup Script
+# Fruscio OS - Environment Setup Script
 # Target: AOSP 7.1.2 (Nougat)
 # =================================================================
 
@@ -10,11 +10,11 @@ set -e
 
 # Configuration - Replace with your actual GitHub username
 GITHUB_USER="backsofangels"
-MANIFEST_URL="https://github.com/${GITHUB_USER}/android_manifest.git"
+MANIFEST_URL="https://github.com/${GITHUB_USER}/fruscio_android_manifest.git"
 MANIFEST_BRANCH="main"
 
 echo "=================================================="
-echo "   Nosferatu OS: Initializing Workspace"
+echo "   Fruscio OS: Initializing Workspace"
 echo "=================================================="
 
 # 1. Check if 'repo' tool is installed
@@ -25,7 +25,7 @@ if ! command -v repo &> /dev/null; then
 fi
 
 # 2. Initialize the repository
-# We point to your custom manifest which links AOSP and Nosferatu trees
+# We point to your custom manifest which links AOSP and Fruscio trees
 echo "[*] Initializing manifest from: ${MANIFEST_URL}"
 repo init -u "$MANIFEST_URL" -b "$MANIFEST_BRANCH"
 
@@ -43,6 +43,6 @@ echo "=================================================="
 echo "   To start the build process, run:"
 echo ""
 echo "   source build/envsetup.sh"
-echo "   lunch nos_emu_x86-eng"
+echo "   lunch fruscio_emu_x86-userdebug"
 echo "   make -j$(nproc)"
 echo "=================================================="

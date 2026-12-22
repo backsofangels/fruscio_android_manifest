@@ -6,8 +6,8 @@
 
   <default remote="aosp" revision="refs/tags/android-7.1.2_r36" sync-j="4"/>
 
-  <project path="device/nosferatu" name="NosferatuOS" remote="github" revision="main" />
-  <project path="vendor/nosferatu" name="vendor_device_nosferatu" remote="github" revision="main" />
+  <project path="device/fruscio" name="Fruscio-OS" remote="github" revision="main" />
+  <project path="vendor/fruscio" name="vendor_device_fruscio" remote="github" revision="main" />
 
   <project name="platform/build" path="build" groups="pdk">
     <copyfile src="core/root.mk" dest="Makefile"/>

@@ -1,0 +1,17 @@
+# repo workspace and build output, if synced inside this checkout
+.repo/
+out/
+*.log
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.iml
+*.swp
+*~
+
+# Signing keys
+*.keystore
+*.jks
